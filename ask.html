@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <title>คำถาม</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-cyborg-gaming.css">
+    <link rel="stylesheet" href="assets/css/owl.css">
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <link rel="stylesheet"href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>
+<!--
+
+TemplateMo 579 Cyborg Gaming
+
+https://templatemo.com/tm-579-cyborg-gaming
+
+-->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+
+<body>
+
+  <!-- ***** Preloader Start ***** -->
+  <div id="js-preloader" class="js-preloader">
+    <div class="preloader-inner">
+      <span class="dot"></span>
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Preloader End ***** -->
+
+  <!-- ***** Header Area Start ***** -->
+  <header class="header-area header-sticky">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <nav class="main-nav">
+                    <!-- ***** Logo Start ***** -->
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/181.jpg" alt="">
+                    </a>
+                    <!-- ***** Logo End ***** -->
+                    <!-- ***** Search End ***** -->
+                    <div class="search-input">
+                      <form id="search" action="#">
+                        <input type="text" placeholder="Type Something" id='searchText' name="searchKeyword" onkeypress="handle" />
+                        <i class="fa fa-search"></i>
+                      </form>
+                    </div>
+                    <!-- ***** Search End ***** -->
+                    <!-- ***** Menu Start ***** -->
+                    <ul class="nav">
+                        <li><a href="index.html">หน้าแรก</a></li>
+                        <li><a href="browse.html" class="active">เนื้อเรื่อง</a></li>
+                        <li><a href="details.html">ประวัติผู้ต้องสงสัย</a></li>
+                        <li><a href="streams.html">คำสอบสวน</a></li>
+                       
+                    <a class='menu-trigger'>
+                        <span>Menu</span>
+                    </a>
+                    <!-- ***** Menu End ***** -->
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <style> .name-button {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      background-color: rgb(93, 94, 94);
+      color: white;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+   
+
+
+
+  </style>
+  </header>
+  <!-- ***** Header Area End ***** -->
+
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12">
+        <div class="page-content">
+
+          <!-- ***** Featured Games Start ***** -->
+          <div class="row">
+            <div class="col-lg-8">
+              <div class="featured-games header-text">
+                <div class="heading-section">
+                  <h4><em>คำถาม</em></h4>
+              </div>
+              <div class="row">
+                <div class="col-lg-12">
+                  <div class="item">
+                    <h4>คำถามที่ 1</h4>
+                    <h5>ใครเป็นคนทำข้อมูลหลุด</h5>
+                    
+                      <button class="name-button" onclick="alertName('ไอซ์')">ไอซ์</button>
+<button class="name-button" onclick="alertName('จูน')">จูน</button>
+<button class="name-button" onclick="alertName('บีม')">บีม</button>
+<button class="name-button" onclick="alertName('เคน')">เคน</button>
+<button class="name-button" onclick="alertName('แซน')">แซน</button>
+<button class="name-button" onclick="alertName('เท็น')">เท็น</button>
+                      
+                  </div>
+                </div>
+                <div class="row">
+                <div class="col-lg-12">
+                  <div class="item">
+                    <h4>คำถามที่ 2</h4>
+                    <h5>ผู้เล่นคิดว่าใครคือคนสมรู้ร่วมคิด</h5>
+                              
+                      <button class="name-button" onclick="alertName('ไอซ์')">ไอซ์</button>
+<button class="name-button" onclick="alertName('จูน')">จูน</button>
+<button class="name-button" onclick="alertName('บีม')">บีม</button>
+<button class="name-button" onclick="alertName('เคน')">เคน</button>
+<button class="name-button" onclick="alertName('แซน')">แซน</button>
+<button class="name-button" onclick="alertName('เท็น')">เท็น</button>
+<button class="name-button" onclick="alertName('ไม่มี')">ไม่มี</button>
+                      
+                  </div>
+                </div>
+              </div>
+            </div>
+                      
+                
+          <!-- ***** Featured Games End ***** -->
+
+          <!-- ***** Start Stream Start ***** -->
+          <div class="start-stream">
+            <div class="col-lg-12">
+              <div class="heading-section">
+                <h4><em></em></h4>
+              </div>
+              <div class="row">
+                <div class="col-lg-4">
+                  <div class="item">
+                    <div class="icon">
+                      <img src="" alt="" style="max-width: 60px; border-radius: 50%;">
+                    </div>
+                    <h4>ไปที่หน้าประวัติ</h4>
+                    <p><a href="streams.html">1ไอซ์ 2 จูน 3แซน 4บีม 5เคน 6เท็น</a></p>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="item">
+                    <div class="icon">
+                      <img src="" alt="" style="max-width: 60px; border-radius: 50%;">
+                    </div>
+                    <h4><a href="details.html">ไปที่คำสอบสวน</a></h4>
+                    <p><a href="details.html">1ไอซ์ 2 จูน 3แซน 4บีม 5เคน 6เท็น</a></p>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="item">
+                    <div class="icon">
+                      <img src="" alt="" style="max-width: 60px; border-radius: 50%;">
+                    </div>
+                    <h4>ไปที่หน้าแรก</h4>
+                    <p><a href="index.html">หน้าแรก</a></p>
+                  </div>
+                </div>
+                <div class="col-lg-12">
+                  <div class="main-button">
+                  
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- ***** Start Stream End ***** -->
+
+          <!-- ***** Live Stream Start ***** -->
+          <div class="live-stream">
+            <div class="col-lg-12">
+              <div class="heading-section">
+                <h4><em>คำใบ้คือ</em>เขาไม่ค่อยปรากฏตัว</h4>
+              </div>
+            </div>
+            
+  
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <p>เว็บไซต์นี้ถูกสร้างโดย © 2/2 <a href="#">โชกุนsigma</a>และกลุ่มนักสือไซเบอร์. 
+          
+          <br>Design: <a href="https://templatemo.com" target="_blank" title="free CSS templates">css templatesจาก</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <!-- Bootstrap core JavaScript -->
+    
+
+
+<script>
+function alertName(name) {
+    if (name === 'เท็น') {
+        Swal.fire({
+            title: 'ถูกต้อง ☑️',
+            text: 'เท็นคือคนที่ทำข้อมูลหลุด\nขอบคุณที่ช่วยตามหาคนร้าย\nคุณจะได้รับปากกา 1 เท่ง',
+            icon: 'success',
+            confirmButtonText: 'เยี่ยมเลย!',
+            confirmButtonColor: '#3085d6'
+        });
+    } else if (name === 'ไอซ์') {
+        Swal.fire({
+            title: 'ผู้สมรู้ร่วมคิด 🕵️‍♂️',
+            text: 'ไอซ์มีส่วนเกี่ยวข้องกับการหลุดของข้อมูล\nแต่ไม่ใช่คนที่ลงมือโดยตรง',
+            icon: 'warning',
+            confirmButtonText: 'เข้าใจแล้ว',
+            confirmButtonColor: '#f0ad4e'
+        });
+    } else {
+        Swal.fire({
+            title: 'ไม่ถูกต้อง ❌',
+            text: 'คุณจะได้รับลูกอม 🍬',
+            icon: 'error',
+            confirmButtonText: 'ลองใหม่อีกครั้ง',
+            confirmButtonColor: '#d33'
+        });
+    }
+}
+
+</script>
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+
+  <script src="assets/js/isotope.min.js"></script>
+  <script src="assets/js/owl-carousel.js"></script>
+  <script src="assets/js/tabs.js"></script>
+  <script src="assets/js/popup.js"></script>
+  <script src="assets/js/custom.js"></script>
+
+
+  </body>
+
+</html>
